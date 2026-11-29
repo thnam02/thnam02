@@ -2,7 +2,7 @@
   "login": "thnam02",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.9312804969147634,
+  "overallPercentile": 0.9322873581569806,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1048,
+      "value": 1057,
       "rank": "S",
-      "percentile": 0.9759613957263275
+      "percentile": 0.9762747401640296
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 15,
+      "value": 16,
       "rank": "SS",
-      "percentile": 0.9812036646741934
+      "percentile": 0.9850418309215075
     },
     {
       "code": "LUK",
@@ -83,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1048
+      "value": 1057
     },
     {
       "id": "unbroken",
@@ -93,7 +93,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 31
+      "value": 32
     },
     {
       "id": "early-bird",
@@ -103,12 +103,12 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 43
+      "value": 44
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 11
+      "value": 12
     },
     {
       "id": "raider",
@@ -128,7 +128,7 @@
     {
       "id": "polyglot",
       "tier": 2,
-      "value": 5
+      "value": 6
     },
     {
       "id": "star-collector",
@@ -158,12 +158,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 106
+      "value": 107
     },
     {
       "id": "daily-grinder",
       "tier": 1,
-      "value": 10
+      "value": 11
     },
     {
       "id": "perfect-week",
@@ -173,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 73
+      "value": 76
     },
     {
       "id": "boss-slayer",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-29",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-11-28",
         "cleared": 1,
@@ -444,10 +449,10 @@
         "total": 3
       }
     ],
-    "perfectDays": 10,
-    "run": 0,
+    "perfectDays": 11,
+    "run": 1,
     "bestRun": 2,
-    "questsDone": 73,
+    "questsDone": 76,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -468,5 +473,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-11-28T21:42:50.520Z"
+  "syncedAt": "2026-11-29T21:43:39.679Z"
 }
