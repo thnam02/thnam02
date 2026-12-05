@@ -48,22 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "12",
-      "to": "13",
-      "at": "2026-11-28T21:42:50.520Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "night-owl",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-28T21:42:50.520Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -193,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 0,
@@ -493,5 +483,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-04T21:58:56.495Z"
+  "syncedAt": "2026-12-05T21:52:23.436Z"
 }
