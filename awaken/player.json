@@ -2,7 +2,7 @@
   "login": "thnam02",
   "level": 13,
   "overall": "A",
-  "overallPercentile": 0.9326092794517737,
+  "overallPercentile": 0.9326211711623045,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1070,
+      "value": 1071,
       "rank": "S",
-      "percentile": 0.9767167189134215
+      "percentile": 0.976750208480502
     },
     {
       "code": "AGI",
@@ -68,7 +68,7 @@
     {
       "id": "relentless",
       "tier": 2,
-      "value": 1070
+      "value": 1071
     },
     {
       "id": "unbroken",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 107
+      "value": 108
     },
     {
       "id": "daily-grinder",
@@ -158,7 +158,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 83
+      "value": 85
     },
     {
       "id": "boss-slayer",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 2,
@@ -467,7 +472,7 @@
     "perfectDays": 12,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 83,
+    "questsDone": 85,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -488,5 +493,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-06T21:49:25.874Z"
+  "syncedAt": "2026-12-08T03:29:23.944Z"
 }
