@@ -1,8 +1,8 @@
 {
   "login": "thnam02",
-  "level": 13,
+  "level": 12,
   "overall": "A",
-  "overallPercentile": 0.9326211711623045,
+  "overallPercentile": 0.9272488283526321,
   "layout": "custom",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 1071,
+      "value": 922,
       "rank": "S",
-      "percentile": 0.976750208480502
+      "percentile": 0.9708377652701745
     },
     {
       "code": "AGI",
-      "value": 54,
+      "value": 42,
       "rank": "S",
-      "percentile": 0.9642189809600699
+      "percentile": 0.9506790555647697
     },
     {
       "code": "INT",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 16,
+      "value": 15,
       "rank": "SS",
-      "percentile": 0.9850418309215075
+      "percentile": 0.9812036646741934
     },
     {
       "code": "LUK",
@@ -53,22 +53,22 @@
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 48
+      "value": 36
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 42
+      "value": 30
     },
     {
       "id": "yolo",
       "tier": 2,
-      "value": 47
+      "value": 35
     },
     {
       "id": "relentless",
-      "tier": 2,
-      "value": 1071
+      "tier": 1,
+      "value": 922
     },
     {
       "id": "unbroken",
@@ -88,12 +88,12 @@
     {
       "id": "weekend-warrior",
       "tier": 2,
-      "value": 44
+      "value": 43
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 12
+      "value": 11
     },
     {
       "id": "raider",
@@ -103,7 +103,7 @@
     {
       "id": "flawless",
       "tier": 1,
-      "value": 89
+      "value": 86
     },
     {
       "id": "healer",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 108
+      "value": 110
     },
     {
       "id": "daily-grinder",
@@ -158,12 +158,12 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 88
+      "value": 89
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 6
+      "value": 7
     },
     {
       "id": "escape-artist",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-11",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-10",
         "cleared": 1,
@@ -472,18 +477,14 @@
         "date": "2026-10-09",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-08",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 12,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 88,
+    "questsDone": 89,
     "bosses": [
+      "2026-12-07",
       "2026-11-23",
       "2026-11-16",
       "2026-11-09",
@@ -503,5 +504,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-11T07:06:17.813Z"
+  "syncedAt": "2026-12-12T07:03:32.173Z"
 }
