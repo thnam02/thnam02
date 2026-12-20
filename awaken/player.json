@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 110
+      "value": 105
     },
     {
       "id": "daily-grinder",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-20",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-19",
         "cleared": 1,
@@ -472,11 +477,6 @@
         "date": "2026-10-18",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-17",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 12,
@@ -504,5 +504,5 @@
       "two-repos"
     ]
   },
-  "syncedAt": "2026-12-19T18:21:59.234Z"
+  "syncedAt": "2026-12-20T18:19:47.041Z"
 }
